@@ -1,20 +1,20 @@
 {
-  "name": "relayline",
-  "package": "relayline",
-  "version": "1.0.0",
-  "title": "مكتبة relayline — مكتبة ccx للغة APL للغة APL",
-  "description": "مكتبة ccx للغة APL. كلمات عربية للغة APL تلف حزمة ccx.",
-  "entry": "relayline_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "relayline"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "relayline"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-relayline"
+ "name": "relayline",
+ "package": "relayline",
+ "version": "1.0.0",
+ "title": "مكتبة relayline للغة APL",
+ "description": "مكتبة ccx للغة APL. كلمات عربية للغة APL تلف حزمة ccx.",
+ "entry": "relayline_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "relayline"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "relayline"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-relayline"
 }
